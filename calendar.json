@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-26T08:16:57+00:00",
+  "updated_utc": "2026-12-11T21:31:15+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -613,5 +613,28 @@
       "quote_url": "https://www.tradingview.com/symbols/TSX-WILD/"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "company": "Blue Ant Media",
+      "title": "Investor Webcast and Q&A",
+      "date": "2026-12-16",
+      "time": "2:00 PM",
+      "timezone": "ET",
+      "event_type": "Investor webcast",
+      "status": "confirmed",
+      "source_url": "https://blueantmedia.com/2026/12/blue-ant-media-to-host-investor-webcast-on-december-16th-2026/",
+      "webcast_url": "https://us02web.zoom.us/webinar/register/WN_-_rH9qftTcKI9KkrsUIz8A",
+      "verified_at": "2026-12-11"
+    },
+    {
+      "company": "Sony Group",
+      "title": "Fiscal 2026 Third Quarter Earnings Announcement",
+      "date": "2027-02-04",
+      "event_type": "Earnings release",
+      "fiscal_period": "Q3 FY2026",
+      "status": "confirmed",
+      "source_url": "https://www.sony.com/en/SonyInfo/IR/news/IR_Schedule2026_E.pdf",
+      "verified_at": "2026-12-11"
+    }
+  ]
 }

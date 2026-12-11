@@ -79,5 +79,27 @@
     "source_url": "https://www.blueantmedia.com/2026/11/blue-ant-media-to-report-fourth-quarter-and-full-year-2026-results-and-host-conference-call-on-november-25-2026/",
     "webcast_url": "https://app.webinar.net/AlQyr3wrRba",
     "verified_at": "2026-11-10"
+  },
+  {
+    "company": "Blue Ant Media",
+    "title": "Investor Webcast and Q&A",
+    "date": "2026-12-16",
+    "time": "2:00 PM",
+    "timezone": "ET",
+    "event_type": "Investor webcast",
+    "status": "confirmed",
+    "source_url": "https://blueantmedia.com/2026/12/blue-ant-media-to-host-investor-webcast-on-december-16th-2026/",
+    "webcast_url": "https://us02web.zoom.us/webinar/register/WN_-_rH9qftTcKI9KkrsUIz8A",
+    "verified_at": "2026-12-11"
+  },
+  {
+    "company": "Sony Group",
+    "title": "Fiscal 2026 Third Quarter Earnings Announcement",
+    "date": "2027-02-04",
+    "event_type": "Earnings release",
+    "fiscal_period": "Q3 FY2026",
+    "status": "confirmed",
+    "source_url": "https://www.sony.com/en/SonyInfo/IR/news/IR_Schedule2026_E.pdf",
+    "verified_at": "2026-12-11"
   }
 ]
