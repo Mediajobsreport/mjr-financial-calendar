@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T13:42:57+00:00",
+  "updated_utc": "2026-12-12T13:44:29+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -633,7 +633,8 @@
       "event_type": "Investor presentation",
       "status": "confirmed",
       "source_url": "https://www.ghco.com/news-releases/news-release-details/graham-holdings-company-announces-virtual-investor-day-5",
-      "verified_at": "2026-12-12"
+      "verified_at": "2026-12-12",
+      "webcast_url": "https://event.on24.com/wcc/r/5535249/201B8CD79FBD9538BD5C92B05B6592A0"
     },
     {
       "company": "Blue Ant Media",
