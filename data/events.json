@@ -101,5 +101,16 @@
     "status": "confirmed",
     "source_url": "https://www.sony.com/en/SonyInfo/IR/news/IR_Schedule2026_E.pdf",
     "verified_at": "2026-12-11"
+  },
+  {
+    "company": "Graham Holdings",
+    "title": "Virtual Investor Day",
+    "date": "2026-12-16",
+    "time": "1:00 PM",
+    "timezone": "ET",
+    "event_type": "Investor presentation",
+    "status": "confirmed",
+    "source_url": "https://www.ghco.com/news-releases/news-release-details/graham-holdings-company-announces-virtual-investor-day-5",
+    "verified_at": "2026-12-12"
   }
 ]

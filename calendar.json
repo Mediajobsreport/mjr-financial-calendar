@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T21:31:15+00:00",
+  "updated_utc": "2026-12-12T13:42:57+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -9,6 +9,16 @@
       "website_url": "https://www.amcnetworks.com/",
       "investor_url": "https://investors.amcnetworks.com/",
       "quote_url": "https://www.tradingview.com/symbols/NASDAQ-AMCX/",
+      "market": "United States"
+    },
+    {
+      "name": "Amazon / MGM Studios",
+      "ticker": "AMZN",
+      "sector": "TV & Streaming",
+      "description": "Amazon's entertainment businesses include Prime Video and Amazon MGM Studios, which produces films and television series.",
+      "website_url": "https://www.aboutamazon.com/what-we-do/entertainment",
+      "investor_url": "https://ir.aboutamazon.com/overview/default.aspx",
+      "quote_url": "https://www.tradingview.com/symbols/NASDAQ-AMZN/",
       "market": "United States"
     },
     {
@@ -614,6 +624,17 @@
     }
   ],
   "events": [
+    {
+      "company": "Graham Holdings",
+      "title": "Virtual Investor Day",
+      "date": "2026-12-16",
+      "time": "1:00 PM",
+      "timezone": "ET",
+      "event_type": "Investor presentation",
+      "status": "confirmed",
+      "source_url": "https://www.ghco.com/news-releases/news-release-details/graham-holdings-company-announces-virtual-investor-day-5",
+      "verified_at": "2026-12-12"
+    },
     {
       "company": "Blue Ant Media",
       "title": "Investor Webcast and Q&A",

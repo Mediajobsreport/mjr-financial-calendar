@@ -10,6 +10,16 @@
     "market": "United States"
   },
   {
+    "name": "Amazon / MGM Studios",
+    "ticker": "AMZN",
+    "sector": "TV & Streaming",
+    "description": "Amazon's entertainment businesses include Prime Video and Amazon MGM Studios, which produces films and television series.",
+    "website_url": "https://www.aboutamazon.com/what-we-do/entertainment",
+    "investor_url": "https://ir.aboutamazon.com/overview/default.aspx",
+    "quote_url": "https://www.tradingview.com/symbols/NASDAQ-AMZN/",
+    "market": "United States"
+  },
+  {
     "name": "BCE / Bell Media",
     "ticker": "BCE",
     "sector": "TV & Streaming",
