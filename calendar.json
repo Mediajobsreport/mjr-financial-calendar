@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T13:44:29+00:00",
+  "updated_utc": "2026-12-15T13:55:52+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -647,6 +647,32 @@
       "source_url": "https://blueantmedia.com/2026/12/blue-ant-media-to-host-investor-webcast-on-december-16th-2026/",
       "webcast_url": "https://us02web.zoom.us/webinar/register/WN_-_rH9qftTcKI9KkrsUIz8A",
       "verified_at": "2026-12-11"
+    },
+    {
+      "company": "Netflix",
+      "date": "2027-01-21",
+      "timezone": "PT",
+      "fiscal_period": "Q4 2026",
+      "status": "confirmed",
+      "verified_at": "2026-12-15",
+      "title": "Fourth Quarter 2026 Earnings Interview",
+      "time": "1:45 PM",
+      "event_type": "Earnings call",
+      "source_url": "https://ir.netflix.net/investor-news-and-events/investor-events/event-details/2027/Netflix-Fourth-Quarter-2026-Earnings-Interview-2027-7S4MqOLGf3/default.aspx",
+      "webcast_url": "https://www.youtube.com/netflixir"
+    },
+    {
+      "company": "Netflix",
+      "date": "2027-01-21",
+      "timezone": "PT",
+      "fiscal_period": "Q4 2026",
+      "status": "confirmed",
+      "verified_at": "2026-12-15",
+      "title": "Fourth Quarter 2026 Financial Results Release",
+      "time": "Approximately 1:01 PM",
+      "event_type": "Earnings release",
+      "source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results/default.aspx",
+      "report_url": "https://ir.netflix.net/financials/quarterly-earnings/default.aspx"
     },
     {
       "company": "Sony Group",
