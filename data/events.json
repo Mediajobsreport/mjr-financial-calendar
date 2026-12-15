@@ -139,5 +139,31 @@
     "event_type": "Earnings call",
     "source_url": "https://ir.netflix.net/investor-news-and-events/investor-events/event-details/2027/Netflix-Fourth-Quarter-2026-Earnings-Interview-2027-7S4MqOLGf3/default.aspx",
     "webcast_url": "https://www.youtube.com/netflixir"
+  },
+  {
+    "company": "Charter Communications",
+    "title": "Fourth Quarter and Full Year 2026 Financial and Operating Results",
+    "date": "2027-01-29",
+    "time": "7:00 AM",
+    "timezone": "ET",
+    "event_type": "Earnings release",
+    "fiscal_period": "Q4 and FY 2026",
+    "status": "confirmed",
+    "source_url": "https://corporate.charter.com/newsroom/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-financial-and-operating-results",
+    "report_url": "https://ir.charter.com/",
+    "verified_at": "2026-12-15"
+  },
+  {
+    "company": "Charter Communications",
+    "title": "Fourth Quarter and Full Year 2026 Financial and Operating Results Webcast",
+    "date": "2027-01-29",
+    "time": "8:30 AM",
+    "timezone": "ET",
+    "event_type": "Earnings webcast",
+    "fiscal_period": "Q4 and FY 2026",
+    "status": "confirmed",
+    "source_url": "https://corporate.charter.com/newsroom/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-financial-and-operating-results",
+    "webcast_url": "https://ir.charter.com/",
+    "verified_at": "2026-12-15"
   }
 ]

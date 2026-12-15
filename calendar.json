@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T13:55:52+00:00",
+  "updated_utc": "2026-12-15T20:57:05+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -673,6 +673,32 @@
       "event_type": "Earnings release",
       "source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results/default.aspx",
       "report_url": "https://ir.netflix.net/financials/quarterly-earnings/default.aspx"
+    },
+    {
+      "company": "Charter Communications",
+      "title": "Fourth Quarter and Full Year 2026 Financial and Operating Results",
+      "date": "2027-01-29",
+      "time": "7:00 AM",
+      "timezone": "ET",
+      "event_type": "Earnings release",
+      "fiscal_period": "Q4 and FY 2026",
+      "status": "confirmed",
+      "source_url": "https://corporate.charter.com/newsroom/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-financial-and-operating-results",
+      "report_url": "https://ir.charter.com/",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "company": "Charter Communications",
+      "title": "Fourth Quarter and Full Year 2026 Financial and Operating Results Webcast",
+      "date": "2027-01-29",
+      "time": "8:30 AM",
+      "timezone": "ET",
+      "event_type": "Earnings webcast",
+      "fiscal_period": "Q4 and FY 2026",
+      "status": "confirmed",
+      "source_url": "https://corporate.charter.com/newsroom/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-financial-and-operating-results",
+      "webcast_url": "https://ir.charter.com/",
+      "verified_at": "2026-12-15"
     },
     {
       "company": "Sony Group",
