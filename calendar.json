@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T05:51:18+00:00",
+  "updated_utc": "2026-12-17T13:19:49+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -624,6 +624,31 @@
     }
   ],
   "events": [
+    {
+      "company": "Cogeco Inc.",
+      "fiscal_period": "Q1 FY2027",
+      "status": "confirmed",
+      "source_url": "https://corpo.cogeco.com/cgo/en/press-room/press-releases/2026-12-16-cogeco-and-cogeco-communications-schedule-the-release-of-their-financial-results-for-the-first-quarter-of-fiscal-2027-and-related-conference-call",
+      "verified_at": "2026-12-17",
+      "title": "First Quarter Fiscal 2027 Financial Results",
+      "date": "2027-01-13",
+      "time": "After market close",
+      "event_type": "Earnings release",
+      "report_url": "https://corpo.cogeco.com/cgo/en/investors/investor-relations/"
+    },
+    {
+      "company": "Cogeco Inc.",
+      "fiscal_period": "Q1 FY2027",
+      "status": "confirmed",
+      "source_url": "https://corpo.cogeco.com/cgo/en/press-room/press-releases/2026-12-16-cogeco-and-cogeco-communications-schedule-the-release-of-their-financial-results-for-the-first-quarter-of-fiscal-2027-and-related-conference-call",
+      "verified_at": "2026-12-17",
+      "title": "First Quarter Fiscal 2027 Earnings Conference Call",
+      "date": "2027-01-14",
+      "time": "8:00 AM",
+      "timezone": "ET",
+      "event_type": "Earnings call",
+      "webcast_url": "https://live.evolvesr.com/e/cogeco-q1-2027"
+    },
     {
       "company": "Netflix",
       "date": "2027-01-21",
