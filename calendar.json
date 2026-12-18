@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T13:19:49+00:00",
+  "updated_utc": "2026-12-18T13:25:35+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -676,6 +676,32 @@
       "report_url": "https://ir.netflix.net/financials/quarterly-earnings/default.aspx"
     },
     {
+      "company": "Comcast",
+      "date": "2027-01-28",
+      "fiscal_period": "Q4 and FY 2026",
+      "status": "confirmed",
+      "source_url": "https://www.cmcsa.com/node/46521/pdf",
+      "verified_at": "2026-12-18",
+      "title": "Fourth Quarter and Full Year 2026 Earnings Conference Call",
+      "time": "8:30 AM",
+      "timezone": "ET",
+      "event_type": "Earnings call",
+      "webcast_url": "https://edge.media-server.com/mmc/p/wsnpq4px"
+    },
+    {
+      "company": "Comcast",
+      "date": "2027-01-28",
+      "fiscal_period": "Q4 and FY 2026",
+      "status": "confirmed",
+      "source_url": "https://www.cmcsa.com/node/46521/pdf",
+      "verified_at": "2026-12-18",
+      "title": "Fourth Quarter and Full Year 2026 Financial Results",
+      "time": "Before the 8:30 AM call",
+      "timezone": "ET",
+      "event_type": "Earnings release",
+      "report_url": "https://www.cmcsa.com/"
+    },
+    {
       "company": "Charter Communications",
       "title": "Fourth Quarter and Full Year 2026 Financial and Operating Results",
       "date": "2027-01-29",
@@ -698,8 +724,8 @@
       "fiscal_period": "Q4 and FY 2026",
       "status": "confirmed",
       "source_url": "https://corporate.charter.com/newsroom/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-financial-and-operating-results",
-      "webcast_url": "https://ir.charter.com/",
-      "verified_at": "2026-12-15"
+      "webcast_url": "https://charter-comms-q4-investor-call-jan-2027.open-exchange.net/",
+      "verified_at": "2026-12-18"
     },
     {
       "company": "Sony Group",
