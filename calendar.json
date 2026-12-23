@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T13:25:35+00:00",
+  "updated_utc": "2026-12-23T01:09:09+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -637,6 +637,31 @@
       "report_url": "https://corpo.cogeco.com/cgo/en/investors/investor-relations/"
     },
     {
+      "company": "Blue Ant Media",
+      "title": "First Quarter Fiscal 2027 Earnings Conference Call",
+      "date": "2027-01-14",
+      "event_type": "Earnings call",
+      "status": "confirmed",
+      "source_url": "https://blueantmedia.com/2026/12/blue-ant-media-to-report-first-quarter-2027-results-and-host-conference-call-on-january-14-2027/",
+      "verified_at": "2026-12-22",
+      "time": "11:00 AM",
+      "timezone": "ET",
+      "fiscal_period": "Q1 FY2027",
+      "webcast_url": "https://app.webinar.net/BYqrlm6x7aw"
+    },
+    {
+      "company": "Cogeco Inc.",
+      "title": "Annual Meeting of Shareholders",
+      "date": "2027-01-14",
+      "event_type": "Shareholder meeting",
+      "status": "confirmed",
+      "source_url": "https://corpo.cogeco.com/cgo/en/press-room/press-releases/2026-12-16-cogeco-and-cogeco-communications-schedule-the-release-of-their-financial-results-for-the-first-quarter-of-fiscal-2027-and-related-conference-call",
+      "verified_at": "2026-12-22",
+      "time": "11:30 AM",
+      "timezone": "ET",
+      "webcast_url": "https://meetings.400.lumiconnect.com/r/participant/live-meeting/400-944-663-087"
+    },
+    {
       "company": "Cogeco Inc.",
       "fiscal_period": "Q1 FY2027",
       "status": "confirmed",
@@ -648,6 +673,17 @@
       "timezone": "ET",
       "event_type": "Earnings call",
       "webcast_url": "https://live.evolvesr.com/e/cogeco-q1-2027"
+    },
+    {
+      "company": "Blue Ant Media",
+      "title": "First Quarter Fiscal 2027 Financial Results",
+      "date": "2027-01-14",
+      "event_type": "Earnings release",
+      "status": "confirmed",
+      "source_url": "https://blueantmedia.com/2026/12/blue-ant-media-to-report-first-quarter-2027-results-and-host-conference-call-on-january-14-2027/",
+      "verified_at": "2026-12-22",
+      "time": "Before market open",
+      "fiscal_period": "Q1 FY2027"
     },
     {
       "company": "Netflix",
@@ -736,6 +772,44 @@
       "status": "confirmed",
       "source_url": "https://www.sony.com/en/SonyInfo/IR/news/IR_Schedule2026_E.pdf",
       "verified_at": "2026-12-11"
+    },
+    {
+      "company": "Gray Media",
+      "title": "J.P. Morgan Global Leveraged Finance Conference (March 1–3, Miami)",
+      "date": "2027-03-01",
+      "event_type": "Investor conference",
+      "status": "confirmed",
+      "source_url": "https://rss.globenewswire.com/news-release/2026/11/18/3406091/0/en/gray-announces-participation-in-upcoming-investor-events.html",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "company": "Fox Corporation",
+      "title": "Investor Event on Digital Growth Strategy",
+      "date": "2027-05-18",
+      "event_type": "Investor event",
+      "status": "confirmed",
+      "source_url": "https://investor.foxcorporation.com/news/corp-press-releases/2026/fox-corporation-to-host-an-investor-event-on-may-18-2027/",
+      "verified_at": "2026-12-22",
+      "webcast_url": "https://investor.foxcorporation.com/events/event-details/fox-corporation-investor-event/"
+    },
+    {
+      "company": "The Walt Disney Company",
+      "title": "Investor Event on Long-Term Strategy",
+      "date": "2027-05-19",
+      "event_type": "Investor event",
+      "status": "confirmed",
+      "source_url": "https://investor.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-to-Host-an-Investor-Event-on-May-19-2027/default.aspx",
+      "verified_at": "2026-12-22",
+      "webcast_url": "https://disney.com/investors"
+    },
+    {
+      "company": "People Inc.",
+      "title": "2027 Annual Meeting of Stockholders",
+      "date": "2027-06-10",
+      "event_type": "Shareholder meeting",
+      "status": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1800227/000110465926138922/tm2632267d1_8k.htm",
+      "verified_at": "2026-12-22"
     }
   ]
 }
