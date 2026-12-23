@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T01:09:09+00:00",
+  "updated_utc": "2026-12-23T13:16:54+00:00",
   "companies": [
     {
       "name": "AMC Networks",
@@ -395,16 +395,6 @@
       "market": "Canada"
     },
     {
-      "name": "Roku",
-      "ticker": "ROKU",
-      "sector": "TV & Streaming",
-      "description": "Connected-TV platform and streaming company with devices, operating systems, advertising, and content.",
-      "website_url": "https://www.roku.com/",
-      "investor_url": "https://ir.roku.com/",
-      "quote_url": "https://stockanalysis.com/stocks/roku/",
-      "market": "United States"
-    },
-    {
       "name": "Rumble",
       "ticker": "RUM",
       "sector": "TV & Streaming",
@@ -587,16 +577,6 @@
       "website_url": "https://thewaltdisneycompany.com/",
       "investor_url": "https://thewaltdisneycompany.com/investor-relations/",
       "quote_url": "https://www.tradingview.com/symbols/NYSE-DIS/",
-      "market": "United States"
-    },
-    {
-      "name": "Warner Bros. Discovery",
-      "ticker": "WBD",
-      "sector": "TV & Streaming",
-      "description": "Global entertainment company with film and television studios, cable networks, and streaming services.",
-      "website_url": "https://www.wbd.com/",
-      "investor_url": "https://ir.wbd.com/",
-      "quote_url": "https://stockanalysis.com/stocks/wbd/",
       "market": "United States"
     },
     {
