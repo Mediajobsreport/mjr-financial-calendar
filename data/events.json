@@ -290,5 +290,14 @@
     "status": "confirmed",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1800227/000110465926138922/tm2632267d1_8k.htm",
     "verified_at": "2026-12-22"
+  },
+  {
+    "company": "Lee Enterprises",
+    "title": "2027 Annual Meeting of Stockholders",
+    "date": "2027-02-18",
+    "event_type": "Shareholder meeting",
+    "status": "confirmed",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-20261210.htm",
+    "verified_at": "2026-12-24"
   }
 ]
