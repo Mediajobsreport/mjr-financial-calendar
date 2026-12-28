@@ -299,5 +299,24 @@
     "status": "confirmed",
     "source_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-20261210.htm",
     "verified_at": "2026-12-24"
+  },
+  {
+    "company": "BCE / Bell Media",
+    "title": "Fourth Quarter 2026 Financial Results",
+    "date": "2027-02-04",
+    "event_type": "Earnings release",
+    "fiscal_period": "Q4 2026",
+    "status": "confirmed",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/718940/000119312526095237/d86662dex992.pdf#page=177",
+    "verified_at": "2026-12-28"
+  },
+  {
+    "company": "Fubo",
+    "title": "2027 Annual Meeting of Stockholders (Virtual)",
+    "date": "2027-03-24",
+    "event_type": "Shareholder meeting",
+    "status": "confirmed",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1484769/000149315226056454/form8-k.htm",
+    "verified_at": "2026-12-28"
   }
 ]
